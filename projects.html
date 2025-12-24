@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Md Sheikh Sayem</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">SAYEM<span>.dev</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="projects.html" class="active"><i class="fas fa-briefcase"></i> Projects</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-content">
+            <h1>My <span class="highlight">Projects</span></h1>
+            <p>Web development and security projects showcase</p>
+        </div>
+    </section>
+
+    <section class="projects-filter">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Web Development</button>
+            <button class="filter-btn" data-filter="security">Security</button>
+            <button class="filter-btn" data-filter="university">University</button>
+        </div>
+    </section>
+
+    <section class="projects-showcase">
+        <div class="projects-grid">
+            <div class="project-card" data-category="web">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80" alt="E-Commerce Platform">
+                    <div class="project-badge">Web Dev</div>
+                </div>
+                <div class="project-info">
+                    <h3>Secure E-Commerce Platform</h3>
+                    <p>A full-featured online shopping platform with secure payment integration, user authentication, and admin dashboard. Implemented security measures against XSS and SQL injection.</p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>JWT</span>
+                    </div>
+                    <a href="https://github.com/sayem4" target="_blank" class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="security">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Security Tool">
+                    <div class="project-badge">Security</div>
+                </div>
+                <div class="project-info">
+                    <h3>Vulnerability Scanner</h3>
+                    <p>A Python-based web vulnerability scanner that detects common security flaws like XSS, SQL Injection, and CSRF vulnerabilities in web applications.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>Security</span>
+                        <span>Testing</span>
+                    </div>
+                    <a href="https://github.com/sayem4" target="_blank" class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="university">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="University Portal">
+                    <div class="project-badge">University</div>
+                </div>
+                <div class="project-info">
+                    <h3>DIU Student Portal Redesign</h3>
+                    <p>Redesigned the user interface of Daffodil International University's student portal with improved UX, responsive design, and additional features for students.</p>
+                    <div class="project-tech">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                        <span>UX Design</span>
+                    </div>
+                    <a href="https://github.com/sayem4" target="_blank" class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="security">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Network Security">
+                    <div class="project-badge">Security</div>
+                </div>
+                <div class="project-info">
+                    <h3>Penetration Testing Lab</h3>
+                    <p>Created a virtual lab environment for practicing penetration testing techniques using Kali Linux, Metasploit, and Nmap for network security assessment.</p>
+                    <div class="project-tech">
+                        <span>Kali Linux</span>
+                        <span>Metasploit</span>
+                        <span>Nmap</span>
+                        <span>VirtualBox</span>
+                    </div>
+                    <a href="https://github.com/sayem4" target="_blank" class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="web">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Weather Dashboard">
+                    <div class="project-badge">Web Dev</div>
+                </div>
+                <div class="project-info">
+                    <h3>Weather Dashboard</h3>
+                    <p>A responsive weather application that fetches real-time data from APIs and displays it in an interactive dashboard with charts and forecasts.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>API</span>
+                        <span>Chart.js</span>
+                        <span>CSS3</span>
+                    </div>
+                    <a href="https://github.com/sayem4" target="_blank" class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="university">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Library System">
+                    <div class="project-badge">University</div>
+                </div>
+                <div class="project-info">
+                    <h3>Library Management System</h3>
+                    <p>A complete library management system with book tracking, member management, and automated notifications for overdue books (University project).</p>
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>MySQL</span>
+                        <span>Swing</span>
+                        <span>Database</span>
+                    </div>
+                    <a href="https://github.com/sayem4" target="_blank" class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="github-section">
+        <div class="section-header">
+            <h2>GitHub <span class="highlight">Activity</span></h2>
+            <p>Explore more of my work on GitHub</p>
+        </div>
+        <div class="github-card">
+            <div class="github-icon">
+                <i class="fab fa-github"></i>
+            </div>
+            <h3>GitHub Profile</h3>
+            <p>Check out my repositories, contributions, and coding activity on GitHub. I regularly upload projects and collaborate on open-source initiatives.</p>
+            <a href="https://github.com/sayem4" target="_blank" class="github-btn">
+                <i class="fab fa-github"></i> Visit GitHub Profile
+            </a>
+            <div class="github-stats">
+                <div class="stat">
+                    <i class="fas fa-code-branch"></i>
+                    <span>Repositories</span>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-star"></i>
+                    <span>Stars</span>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-code"></i>
+                    <span>Contributions</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Navigation</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h3>My Work</h3>
+                <a href="https://github.com/sayem4" target="_blank"><i class="fab fa-github"></i> GitHub: sayem4</a>
+                <p><i class="fas fa-envelope"></i> sayem6268@gmail.com</p>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2023 Md Sheikh Sayem. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
